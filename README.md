@@ -1,4 +1,5 @@
 # 🎓 YouTube Course Convertor
+### Convert Long YouTube Videos into an Interactive Leaning Platform
 
 > Transform long YouTube educational videos into a structured, interactive learning experience.
 
@@ -30,53 +31,47 @@ The application provides a cleaner and more engaging learning experience while p
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
+| Category | Technologies |
+|----------|--------------|
+| Frontend | React, Vite, Axios, React YouTube |
+| Backend | Node.js, Express, CORS |
+| AI | Google Gemini, Xenova Transformers |
+| Video Processing | youtube-transcript, youtube-captions-scraper, ytdl-core |
 
-### Frontend
+## 🏗 Architecture
 
-- React
-- JavaScript
-- HTML5
-- CSS3
+YouTube Video
 
-### Backend
+↓
 
-- Node.js
-- Express.js
+Transcript Extraction
 
-### AI / NLP
+↓
 
-- Transformers
-- Hugging Face
-- NLTK
+AI Processing
 
-### Other
+↓
 
-- YouTube APIs
-- Git
-- GitHub
+Chapter Organization
 
+↓
+
+React Frontend
+
+↓
+
+Interactive Learning Interface
 ---
 
 ## 📂 Project Structure
 
 youtube-course-convertor/
-│
-├── client/
-│   ├── src/
-│   ├── public/
-│   └── ...
-│
-├── server/
-│   ├── routes/
-│   ├── controllers/
-│   ├── models/
-│   └── ...
-│
+
+├── frontend/
+├── backend/
 ├── screenshots/
-│
 ├── docs/
-│
 ├── .gitignore
 └── README.md
 
@@ -140,12 +135,22 @@ npm start
 - Certificates
 - Course recommendations
 - Cloud synchronization
+- User authentication
+- Bookmark lessons
+- Multi-language support
+- Export study notes
 
 ---
 
 ## 👩‍💻 Author
 
+## 👩‍💻 Author
+
 **Sangtina Jagtiani**
 
-Data Science Student
+Final Year B.E. Data Science Student
+
+GitHub: https://github.com/sangtina
+
+LinkedIn: (your LinkedIn)
 
