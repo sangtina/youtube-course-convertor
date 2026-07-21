@@ -21,13 +21,15 @@ The application provides a cleaner and more engaging learning experience while p
 
 ## ✨ Features
 
-- 📺 Embedded YouTube player
-- 📚 Automatic chapter extraction
-- ✅ Lesson completion tracking
-- 📊 Learning progress indicator
-- 🔄 Resume learning from previous progress
-- 📱 Responsive user interface
-- 🎯 Interactive course navigation
+- 📺 Embedded YouTube video player
+- 📑 Automatic chapter extraction
+- 📝 Transcript retrieval for each chapter
+- 🤖 AI-powered chapter summarization
+- ❓ AI-generated multiple-choice quizzes
+- 🔄 Local NLP fallback when Gemini is unavailable
+- 📊 Learning progress tracking
+- 📱 Responsive React interface
+- 🔗 REST API integration between frontend and backend
 
 ---
 
