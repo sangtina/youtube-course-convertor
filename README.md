@@ -82,30 +82,46 @@ youtube-course-convertor/
 
 ```bash
 git clone https://github.com/sangtina/youtube-course-convertor.git
+cd youtube-course-convertor
 ```
 
 ### Install Dependencies
 
-Client
+Frontend
 
 ```bash
-cd client
+cd frontend
 npm install
 ```
 
-Server
+Backend
 
 ```bash
-cd server
+cd ../backend
 npm install
 ```
 
-### Run
+### Start the Backend Server
 
 ```bash
-npm start
+cd backend
+node server.js
+```
+### Start the Frontend Application
+
+```bash
+cd frontend
+npm run dev
+```
+### Open the Application
+
+Open your browser and navigate to:
+
+```
+http://localhost:5173
 ```
 
+(Vite uses port **5173** by default.)
 ---
 
 ## 📷 Screenshots
@@ -142,7 +158,6 @@ npm start
 
 ---
 
-## 👩‍💻 Author
 
 ## 👩‍💻 Author
 
