@@ -80,32 +80,77 @@ youtube-course-convertor/
 
 ## 🚀 Getting Started
 
-### Clone Repository
+## 🚀 Getting Started
+
+Follow these steps to set up and run the project locally.
+
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/sangtina/youtube-course-convertor.git
+cd youtube-course-convertor
 ```
 
-### Install Dependencies
+### 2. Install Dependencies
 
-Client
+#### Frontend
 
 ```bash
-cd client
+cd frontend
 npm install
 ```
 
-Server
+#### Backend
 
 ```bash
-cd server
+cd ../backend
 npm install
 ```
 
-### Run
+### 3. Configure Environment Variables
+
+Create a `.env` file inside the `backend` folder and add:
+
+```env
+GEMINI_API_KEY=your_api_key_here
+```
+
+### 4. Start the Frontend
+
+Open a terminal and run:
 
 ```bash
-npm start
+cd frontend
+npm run dev
+```
+
+The frontend will start at:
+
+```
+http://localhost:5173
+```
+
+### 5. Start the Backend
+
+Open **a second terminal** and run:
+
+```bash
+cd backend
+node server.js
+```
+
+The backend will start at:
+
+```
+http://localhost:5000
+```
+
+### 6. Open the Application
+
+Visit:
+
+```
+http://localhost:5173
 ```
 
 ---
